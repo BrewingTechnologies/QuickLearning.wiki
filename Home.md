@@ -11,7 +11,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 Our applications is structured as follows:
 
 # Team Members 
-![Amit Bhayal](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg)
+![Amit Bhayal](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg){:height="36px" width="36px"}
 ![Ankush Gurhani](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg)
 ![Sharanya Dave](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sharanya.jpeg)
 ![Sravani Eata](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sravani.jpeg)
