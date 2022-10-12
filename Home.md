@@ -1,5 +1,3 @@
-
-![IMG_1855](https://user-images.githubusercontent.com/114717077/195460381-02943726-b751-49ca-a13d-eaffe4c28ef3.JPG)
 ![image0](https://user-images.githubusercontent.com/114717077/195460388-fb8149c0-0cf8-4b14-83eb-c2740db7928d.jpeg)
 Welcome to the BrewingTechnologies wiki!
 # QuickLearnig
