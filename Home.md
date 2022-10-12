@@ -23,7 +23,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="350" height="350">
 <em>Amit Bhayal</em>
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg" width="350" height="400">
-<em>Ankush Gurhani</em>
+<em>Ankush</em>
 <img src ="https://user-images.githubusercontent.com/114717077/195460388-fb8149c0-0cf8-4b14-83eb-c2740db7928d.jpeg" width="350" height="400">
 <em>Genius Machado</em>
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sharanya.jpeg" width="350" height="350">
