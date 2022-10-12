@@ -15,6 +15,10 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 [Youtube Link of Presentation](https://youtu.be/A3DxvCDOWlw)
 
+# Team Contract
+
+[Team Contract](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Contract.pdf)
+
 # Team Members 
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="350" height="350">
 <em>Amit Bhayal</em>
