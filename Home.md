@@ -9,7 +9,10 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 # Presentation
 [Deliverable 1.pdf](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pdf)
-[Deliverable 1.ppt](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pdf)
+
+[Deliverable 1.pptx](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pptx)
+
+Youtube Link of Presentation: https://youtu.be/A3DxvCDOWlw
 
 # Team Members 
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="350" height="350">
@@ -24,5 +27,3 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <em>Sravani Eata</em>
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Usha.jpeg" width="350" height="350">
 <em>Usha</em>
-
-https://youtu.be/A3DxvCDOWlw
