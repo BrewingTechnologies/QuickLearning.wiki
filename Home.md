@@ -7,8 +7,8 @@ The **_frontend_** of QuickLearning is implemented using **_ReactJs_**. So that 
 For **_backend_** we are using **_java_**, and testing Node JS.<br />
 And the **_Database_** we are using testing **_Mongo DB_** and MySQL. 
 
-# File Structure
-Our applications is structured as follows:
+[# File Structure
+Our applications is structured as follows:](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pdf)
 
 # Team Members 
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="350" height="350">
