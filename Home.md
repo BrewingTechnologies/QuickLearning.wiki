@@ -8,7 +8,8 @@ For **_backend_** we are using **_java_**, and testing Node JS.<br />
 And the **_Database_** we are using testing **_Mongo DB_** and MySQL. 
 
 # File Structure
-Our applications is structed as follows:
+Our applications is structured as follows:
 
-# Team Memeber
+# Team Members 
+![Amit Bhayal](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg)
 
