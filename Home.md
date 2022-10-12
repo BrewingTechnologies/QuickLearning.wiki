@@ -13,7 +13,7 @@ Our applications is structured as follows:
 # Team Members 
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="350" height="350">
 <em>Amit Bhayal</em>
-(https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg)
+(img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg" width="350" height="350")
 <em>Ankush Gurhani</em>
 ![Sharanya Dave](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sharanya.jpeg)
 ![Sravani Eata](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sravani.jpeg)
