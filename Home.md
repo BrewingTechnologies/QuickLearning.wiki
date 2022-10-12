@@ -6,18 +6,7 @@ This is a web based learing management application designed specifically to crea
 # Design
 The **_frontend_** of QuickLearning is implemented using **_ReactJs_**. So that the user can view their courses/portal using the website as well as the mobile application.<br />
 For **_backend_** we are using **_java_**, and testing Node JS.<br />
-And the **_Database_** we are using testing **_Mongo DB_** and MySQL. 
-
-# Presentation
-[Deliverable 1.pdf](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pdf)
-
-[Deliverable 1.pptx](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pptx)
-
-[Youtube Link of Presentation](https://youtu.be/A3DxvCDOWlw)
-
-# Team Contract
-
-[Team Contract](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Contract.pdf)
+And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 <h1 align="left">Team Members</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
@@ -40,4 +29,13 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <tr>
 </tbody></table>
 
+# Presentation
+[Deliverable 1.pdf](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pdf)
 
+[Deliverable 1.pptx](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pptx)
+
+[Youtube Link of Presentation](https://youtu.be/A3DxvCDOWlw)
+
+# Team Contract
+
+[Team Contract](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Contract.pdf)
