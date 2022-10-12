@@ -12,10 +12,14 @@ Our applications is structured as follows:
 
 # Team Members 
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="350" height="350">
-<em>Amit Bhayal</em>
-(img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg" width="350" height="350")
+<figcaption align = "center"><b><em>Amit Bhayal</em></b></figcaption>
+
+<img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg" width="350" height="400">
 <em>Ankush Gurhani</em>
-![Sharanya Dave](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sharanya.jpeg)
-![Sravani Eata](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sravani.jpeg)
-![Usha](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Usha.jpeg)
+<img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sharanya.jpeg" width="350" height="350">
+<em>Sharanya Dave</em>
+<img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sravani.jpeg" width="350" height="350">
+<em>Sravani Eata</em>
+<img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Usha.jpeg" width="350" height="350">
+<em>Usha</em>
 
