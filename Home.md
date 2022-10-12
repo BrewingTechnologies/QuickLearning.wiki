@@ -11,7 +11,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 Our applications is structured as follows:
 
 # Team Members 
-<img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="300" height="600">
+<img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="400" height="600">
 <figcaption align = "center"><b>Amit Bhayal</b></figcaption>
 
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg" width="350" height="400">
