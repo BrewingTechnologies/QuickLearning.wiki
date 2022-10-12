@@ -12,4 +12,8 @@ Our applications is structured as follows:
 
 # Team Members 
 ![Amit Bhayal](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg)
+![Ankush Gurhani](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg)
+![Sharanya Dave](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sharanya.jpeg)
+![Sravani Eata](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sravani.jpeg)
+![Usha](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Usha.jpeg)
 
