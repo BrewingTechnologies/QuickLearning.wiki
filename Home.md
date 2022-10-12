@@ -12,7 +12,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 [Deliverable 1.pptx](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pptx)
 
-Youtube Link of Presentation: https://youtu.be/A3DxvCDOWlw
+[Youtube Link of Presentation](https://youtu.be/A3DxvCDOWlw)
 
 # Team Members 
 <img src ="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="350" height="350">
