@@ -19,8 +19,6 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 [Team Contract](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Contract.pdf)
 
-# Team Members 
-
 <h1 align="left">Team Members</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
