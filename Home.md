@@ -36,6 +36,6 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 [Youtube Link of Presentation](https://youtu.be/A3DxvCDOWlw)
 
-# Team Contract
+# Team Working Agreement
 
-[Team Contract](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Contract.pdf)
+[Team Working Agreement](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Contract.pdf)
