@@ -28,9 +28,9 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 </tbody></table>
 
 # Presentation
-[Deliverable 1.pdf](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pdf)
+[Deliverable 1.pdf](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pdf)
 
-[Deliverable 1.pptx](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/BrewingTechnologies%20-%20Deliverable%201.pptx)
+[Deliverable 1.pptx](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx)
 
 [Youtube Link of Presentation](https://youtu.be/A3DxvCDOWlw)
 
