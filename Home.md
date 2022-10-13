@@ -10,19 +10,19 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="250"><br>Amit Bhayal<br /> (<a href="mailto:ab43924N@pace.edu">AB43924N@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Amit.jpg" width="300"><br>Amit Bhayal<br /> (<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg" width="250"><br>Ankush Gurhani<br /> (<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Ankush.jpeg" width="225"><br>Ankush Gurhani<br /> (<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://user-images.githubusercontent.com/114717077/195460388-fb8149c0-0cf8-4b14-83eb-c2740db7928d.jpeg" width="250"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
+<img src="https://user-images.githubusercontent.com/114717077/195460388-fb8149c0-0cf8-4b14-83eb-c2740db7928d.jpeg" width="225"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sharanya.jpeg" width="250"><br>Sharanya Dave<br />(<a href="mailto:sd98623n@pace.edu">sd98623n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sharanya.jpeg" width="225"><br>Sharanya Dave<br />(<a href="mailto:sd98623n@pace.edu">sd98623n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sravani.jpeg" width="250"><br>Sravani Eata <br />(<a href="mailto:se59820n@pace.edu">se59820n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Sravani.jpeg" width="225"><br>Sravani Eata <br />(<a href="mailto:se59820n@pace.edu">se59820n@pace.edu</a>)</td>
 <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Usha.jpeg" width="250"><br>Usha Tirumalasetty <br />(<a href="mailto:ut47091n@pace.edu">ut47091n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Usha.jpeg" width="225"><br>Usha Tirumalasetty <br />(<a href="mailto:ut47091n@pace.edu">ut47091n@pace.edu</a>)</td>
   </tr>
 <tr>
 </tbody></table>
