@@ -65,6 +65,8 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 </tr>
 </tr>
 </tbody></table>
+# Custom Logo 
+[Logo](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/logo-dark.jpeg)
 
 # Presentation
 [Deliverable 1.pdf](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pdf)
