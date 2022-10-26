@@ -76,7 +76,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 [Youtube Link of Presentation](https://youtu.be/A3DxvCDOWlw)
 
-[Youtube Link of Presentation 2]()
+[Youtube Link of Presentation 2](https://www.youtube.com/watch?v=CBZZxj2tDic)
 
 # Links to Jira & slack
 
