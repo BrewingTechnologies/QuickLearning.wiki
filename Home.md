@@ -78,6 +78,12 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 [Youtube Link of Presentation 2]()
 
+# Links to Jira & slack
+
+[Jira](https://quicklearningbybrewingtechs.atlassian.net)
+
+[Slack Channel](http://brewingtechnology.slack.com)
+
 # Team Working Agreement
 
 [Team Working Agreement](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Working%20Agreement.pdf)
