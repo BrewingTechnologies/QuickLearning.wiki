@@ -84,6 +84,12 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 [Slack Channel](http://brewingtechnology.slack.com)
 
+# User Stories & Test Case 
+
+[User stories](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/userstory%20(2).xlsx)
+
+[Test cases](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Test_updated.xlsx)
+
 # Team Working Agreement
 
 [Team Working Agreement](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Working%20Agreement.pdf)
