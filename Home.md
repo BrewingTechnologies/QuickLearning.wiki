@@ -27,6 +27,9 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <tr>
 </tbody></table>
 
+# Project Flow
+The front end of quick learning is implemented on React JS so that the users are able to view and interact with a web application from all the supported browsers and mobile applications as well. The back end of QuickLearnig is implemented in java. And the database system which we will be using is Mongo DB.
+
 # Languages and Tools
 <table>
   <tbody><tr>
