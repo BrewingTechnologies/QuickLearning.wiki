@@ -48,6 +48,21 @@ The front end of quick learning is implemented on React JS so that the users are
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/WhatsApp%20Image%202022-10-26%20at%202.11.13%20PM.jpeg" width="225"><br>Slack <br /></td>
 </tr>
+<tr>
+    <td align="center" valign="center">
+<img src="<tr>
+    <td align="center" valign="center">
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/java.png" width="225"><br>Java<br /></td>
+    <td align="center" valign="center">
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/mongodb.png" width="225"><br>Mongo DB <br /></td>
+    <td align="center" valign="center">
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/WhatsApp%20Image%202022-10-26%20at%202.11.13%20PM.jpeg" width="225"><br>Slack <br /></td>
+</tr>" width="225"><br>Java<br /></td>
+    <td align="center" valign="center">
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/mongodb.png" width="225"><br>Mongo DB <br /></td>
+    <td align="center" valign="center">
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/WhatsApp%20Image%202022-10-26%20at%202.11.13%20PM.jpeg" width="225"><br>Slack <br /></td>
+</tr>
 </tbody></table>
 
 # Presentation
