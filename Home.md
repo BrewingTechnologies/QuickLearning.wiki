@@ -70,6 +70,10 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 [Deliverable 1.pptx](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx)
 
+[Deliverable 2.pdf](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf)
+
+[Deliverable 2.pptx](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx)
+
 [Youtube Link of Presentation](https://youtu.be/A3DxvCDOWlw)
 
 # Team Working Agreement
