@@ -61,7 +61,7 @@ The front end of quick learning is implemented on React JS so that the users are
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-10-26%20at%202.56.10%20PM.png" width="225"><br>Visual Code <br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/WhatsApp%20Image%202022-10-26%20at%202.11.13%20PM.jpeg" width="225"><br>Slack <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/xampp.jpeg" width="225"><br>Xampp <br /></td>
 </tr>
 </tbody></table>
 
