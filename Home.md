@@ -52,7 +52,7 @@ The front end of quick learning is implemented on React JS so that the users are
     <td align="center" valign="center">
 <img src="<tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/java.png" width="225"><br>Java<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Mysql.jpeg" width="225"><br>Mysql<br /></td>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/mongodb.png" width="225"><br>Mongo DB <br /></td>
     <td align="center" valign="center">
