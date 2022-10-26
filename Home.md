@@ -31,19 +31,17 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <table>
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpeg" width="300"><br>Amit Bhayal<br /> (<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/React%20JS.png" width="300"><br>React Js<br /> </td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" width="225"><br>Ankush Gurhani<br /> (<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-09-28%20at%2010.05.47%20PM.png" width="225"><br>Jira<br /> </td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Genius%20Machado.jpeg" width="225"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-09-28%20at%2012.51.20%20PM.png" width="225"><br>HTML & CSS<br /></td>
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Sharanya%20Dave.jpeg" width="225"><br>Sharanya Dave<br />(<a href="mailto:sd98623n@pace.edu">sd98623n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/java.png" width="225"><br>Java<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Sravani%20Eata.jpeg" width="225"><br>Sravani Eata <br />(<a href="mailto:se59820n@pace.edu">se59820n@pace.edu</a>)</td>
-<td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Usha%20Tirumalasetty.jpeg" width="225"><br>Usha Tirumalasetty <br />(<a href="mailto:ut47091n@pace.edu">ut47091n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/mongodb.png" width="225"><br>Mongo DB <br /></td>
   </tr>
 <tr>
 </tbody></table>
