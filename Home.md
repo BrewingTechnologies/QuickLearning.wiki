@@ -71,27 +71,16 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 [Logo](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/logo-dark.jpeg)
 
 # Presentation
-[Deliverable 1.pdf](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pdf)
-
-[Deliverable 1.pptx](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx)
-
-[Youtube Link of Presentation 1](https://youtu.be/A3DxvCDOWlw)
-
-[Deliverable 2.pdf](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf)
-
-[Deliverable 2.pptx](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx)
-
-[Youtube Link of Presentation 2](https://www.youtube.com/watch?v=CBZZxj2tDic)
 
 <li>
 <p><a href="https://youtu.be/A3DxvCDOWlw" rel="nofollow">Watch Deliverable 1 Presentation Video</a>
-<br>1a. <a href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf">View Deliverable 1 Presentation Slides as PDF</a>
-<br>1b. <a id="user-content-raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a></p>
+<br>1a. <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pdf">View Deliverable 1 Presentation Slides as PDF</a>
+<br>1b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a></p>
 </li>
 <li>
 <p><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
-<br>2a. <a href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf">View Deliverable 2 Presentation Slides as PDF</a>
-<br>2b. <a id="user-content-raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a></p>
+<br>2a. <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf">View Deliverable 2 Presentation Slides as PDF</a>
+<br>2b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a></p>
 </li>
 
 # Links to Jira & slack
