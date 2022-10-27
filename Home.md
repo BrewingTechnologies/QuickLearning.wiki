@@ -81,7 +81,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <p><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
 <br>2a. <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf">View Deliverable 2 Presentation Slides as PDF</a>
 <br>2b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br>2c. <a id="user-content-raw-url" href="[ link ](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/LIVE%20DEMO.mp4)">Download Deliverable 2 Live Demo</a></p>
+<br>2b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/LIVE%20DEMO.mp4">Download Deliverable 2 Presentation Live Demo</a></p>
 
 </li>
 
