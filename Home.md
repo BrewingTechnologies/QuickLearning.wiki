@@ -78,10 +78,10 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <br> 1b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a></p>
 </li>
 <li>
-<p><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
-<br>2a. <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf">View Deliverable 2 Presentation Slides as PDF</a>
-<br>2b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br>2c. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/LIVE%20DEMO.mp4">Download Deliverable 2 Presentation Live Demo</a></p>
+<p><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">2.Watch Deliverable 2 Presentation Video</a>
+<br> 2a. <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf">View Deliverable 2 Presentation Slides as PDF</a>
+<br> 2b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br> 2c. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/LIVE%20DEMO.mp4">Download Deliverable 2 Presentation Live Demo</a></p>
 </li>
 
 # Links to Jira & slack
