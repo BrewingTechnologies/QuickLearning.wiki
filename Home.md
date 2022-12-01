@@ -90,6 +90,10 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <br> 3c. <a id="user-content-raw-url" href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Deliverable 3 Presentation Live Demo</a></p>
 </li>
 
+# Tech Paper
+
+[Tech Paper](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Deliverable%203_Tech%20Paper_Team%205.pdf)
+
 # Links to Jira & slack
 
 [Jira](https://quicklearningbybrewingtechs.atlassian.net)
