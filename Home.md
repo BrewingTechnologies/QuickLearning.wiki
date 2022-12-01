@@ -86,7 +86,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <li>
 <p><a href="https://youtu.be/A3DxvCDOWlw" rel="nofollow">1. Watch Deliverable 3 Presentation Video</a>
 <br> 3a. <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pdf">View Deliverable 1 Presentation Slides as PDF</a>
-<br> 3b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a></p>
+<br> 3b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a></p>
 
 
 # Links to Jira & slack
