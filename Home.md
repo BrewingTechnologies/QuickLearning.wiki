@@ -86,13 +86,6 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <li>
 <p><a href="https://www.youtube.com/watch?v=38wKlUfpBC8" rel="nofollow">3. Watch Deliverable 3 Presentation Video</a>
 <br> 3a. <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pdf">View Deliverable 3 Presentation Slides as PDF</a>
-<br> 3b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a></p>
-<br> 3c. <a id="user-content-raw-url" href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Deliverable 3 Presentation Live Demo</a></p>
-</li>
-
-<li>
-<p><a href="https://www.youtube.com/watch?v=38wKlUfpBC8" rel="nofollow">3. Watch Deliverable 3 Presentation Video</a>
-<br> 3a. <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pdf">View Deliverable 3 Presentation Slides as PDF</a>
 <br> 3b. <a id="user-content-raw-url" href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br> 3c. <a id="user-content-raw-url" href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Deliverable 3 Presentation Live Demo</a></p>
 </li>
