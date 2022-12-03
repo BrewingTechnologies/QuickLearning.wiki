@@ -29,23 +29,23 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 </tbody></table>
 
 # Languages, Databases and Tools
-<table>
+<table  align=center>
   <tbody><tr>
     <caption><h2 style="font-size:40px;">Coding Languages</h2></caption>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/reactjs.jpg" width="200"><br>React Js<br /> </td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/php.jpg" width="200"><br>php<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/php.jpg" width="200"><br>PHP<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/javascript.jpg" width="200"><br>Javascript<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/javascript.jpg" width="200"><br>JavaScript<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/html.jpg" width="200"><br>HTML 5<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/html.jpg" width="200"><br>HTML5<br /></td>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/css.jpg" width="200"><br>CSS<br /></td>
 </tr>
 </tbody></table>
 
-<table>
+<table  align=center>
 <tbody><tr>
 <caption><h2 style="font-size:40px;">Databases</h2></caption>
     <td align="center" valign="center">
@@ -57,16 +57,13 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 </tr>
 </tbody></table>
 
-<table>
+<table  align=center>
 <tr>
 <caption><h2 style="font-size:40px;">Tools</h2></caption>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/visual%20studio%20code.jpg" width="200"><br>Visual Studio Code <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/xampp.jpg" width="200"><br>Xampp<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/xampp.jpg" width="200"><br>Xampp <br /></td>
-</tr>
-<td align="center" valign="center">
-<tr>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/visual%20studio%20code.jpg" width="200"><br>Visual Studio Code<br /></td>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" width="200"><br>JIRA<br /> </td>
     <td align="center" valign="center">
@@ -74,6 +71,12 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg" width="200"><br>GitHub <br /></td>
 </tbody></table>
+</tr>
+<td align="center" valign="center">
+<tr>
+</tbody></table>
+
+<br>
 
 # Custom Logo 
 
