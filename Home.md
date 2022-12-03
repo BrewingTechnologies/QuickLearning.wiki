@@ -95,13 +95,13 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <li><a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg&t=1s">Watch Live Demo on Youtube</a></li>
 </ul>
 
-<p><strong>Sprint 4/Deliverable 4</strong></p>
+<!--<p><strong>Sprint 4/Deliverable 4</strong></p>
 <ul>
 <li><a href="" rel="nofollow">Watch Presentation on Youtube</a></li>
 <li><a href="">Download Presentation in .pptx Fromat</a></li>
 <li><a href="" rel="nofollow">Download Presentation in .pdf Fromat</a></li>
 <li><a href="">Watch Live Demo on Youtube</a></li>
-</ul>
+</ul>-->
 
 # Tech Paper
 
