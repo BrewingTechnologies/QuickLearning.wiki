@@ -85,7 +85,7 @@
 
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo.jpeg">QuickLearning Logo</a></p>
 
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo_transparent.png">QuickLearning Logo: Transparent</a></p>
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo_transparent%20background.png">QuickLearning Logo: Transparent Background</a></p>
 
 <br>
 
@@ -130,9 +130,9 @@
 
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Tech Paper</a></p>
 
-<br>
+<!--<br>
 
-<!--# Links to Jira & slack
+# Links to Jira & slack
 
 [Jira](https://quicklearningbybrewingtechs.atlassian.net)
 
