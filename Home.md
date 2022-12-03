@@ -132,7 +132,7 @@
 
 <h1 align="center">Links to Jira & slack</h1>
 <p align="center">
-<a href="https://quicklearningbybrewingtechs.atlassian.net">Jira</a><br>
+<a href="https://quicklearningbybrewingtechs.atlassian.net">Jira</a><br><br>
 <a href="http://brewingtechnology.slack.com">Slack</a>
 </p>
 
@@ -140,7 +140,7 @@
 
 <h1 align="center">Test Cases & User Stories</h1>
 <p align="center">
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Test Cases</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Test Cases</a><br><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/User%20Stories.xlsx">User Stories</a>
 </p>
 
