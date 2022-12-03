@@ -32,7 +32,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <table>
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/reactjs.jpg" width="300"><br>React Js<br /> </td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/reactjs.jpg" width="225"><br>React Js<br /> </td>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" width="225"><br>Jira<br /> </td>
     <td align="center" valign="center">
