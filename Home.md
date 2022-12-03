@@ -93,16 +93,16 @@
 
 <p align="center"><strong>Sprint 1/Deliverable 1</strong><br>
 <a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx">Download Presentation in .pptx Format</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pdf" rel="nofollow">Download Presentation in .pdf Format</a>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pptx">Download Presentation in .pptx Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pdf" rel="nofollow">Download Presentation in .pdf Format</a>
 </p>
 
 <br>
 
 <p align="center"><strong>Sprint 2/Deliverable 2</strong><br>
 <a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx">Download Presentation in .pptx Format</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pptx">Download Presentation in .pptx Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
 <a href="https://www.youtube.com/watch?v=DTecCEeGKV4&feature=youtu.be">Watch Live Demo on Youtube</a>
 </p>
 
@@ -110,8 +110,8 @@
 
 <p align="center"><strong>Sprint 3/Deliverable 3</strong><br>
 <a href="https://www.youtube.com/watch?v=38wKlUfpBC8&t=1s" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pptx">Download Presentation in .pptx Format</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pptx">Download Presentation in .pptx Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
 <a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg&t=1s">Watch Live Demo on Youtube</a>
 </p>
 
