@@ -1,11 +1,15 @@
 <h1 align="center"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo.jpeg" width="175" height="65"></h1>
-This is a web based learning management application designed specifically to create, distribute, and manage the delivery of educational content. Making the course details available to the student all in one place. The primary goal of QuickLearning is helping the student plan their course work and prioritize the deadlines in a better way. Using QuickLearning the admin can create different user profiles like Teacher and Student. This allows the teacher to review the individual performance of each student. Due to push notifications the students never miss any new content uploaded also the deadlines allow them to submit the assignment on time. QuickLearning can be a stand alone product hosted on the company server, or it can be hosted on a cloud based platform by a software firm.
+<p  align="center">This is a web based learning management application designed specifically to create, distribute, and manage the delivery of educational content. Making the course details available to the student all in one place. The primary goal of QuickLearning is helping the student plan their course work and prioritize the deadlines in a better way. Using QuickLearning the admin can create different user profiles like Teacher and Student. This allows the teacher to review the individual performance of each student. Due to push notifications the students never miss any new content uploaded also the deadlines allow them to submit the assignment on time. QuickLearning can be a stand alone product hosted on the company server, or it can be hosted on a cloud based platform by a software firm.</p>
 
-<h1 align="left">Design</h1>
-The frontend of QuickLearning is implemented using ReactJs & PHP. So that the user can view their courses/portal using the website as well as the mobile application. For backend we are using java, and for testing Node JS and the Database we are using testing Mongo DB, MySQL and apache.
+<br>
 
-<h1 align="left">Team Members</h1>
-<table>
+<h1 align="center">Design</h1>
+<p  align="center">The frontend of QuickLearning is implemented using ReactJs & PHP. So that the user can view their courses/portal using the website as well as the mobile application. For backend we are using java, and for testing Node JS and the Database we are using testing Mongo DB, MySQL and apache.</p>
+
+<br>
+
+<h1 align="center">Team Members</h1>
+<table align="center">
   <tbody><tr>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpeg" width="225"><br>Amit Bhayal<br /> (<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
@@ -27,7 +31,7 @@ The frontend of QuickLearning is implemented using ReactJs & PHP. So that the us
 
 <br>
 
-# Languages, Databases and Tools
+<h1 align="center">Languages, Databases and Tools</h1>
 <table  align=center>
   <tbody><tr>
     <caption><h2 style="font-size:40px;">Coding Languages</h2></caption>
@@ -81,6 +85,8 @@ The frontend of QuickLearning is implemented using ReactJs & PHP. So that the us
 
 [Logo](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/logo-dark.jpeg)
 
+<br>
+
 # Presentations (Sprint Reviews)
 
 <p><strong>Sprint 1/Deliverable 1</strong></p>
@@ -114,9 +120,13 @@ The frontend of QuickLearning is implemented using ReactJs & PHP. So that the us
 <li><a href="">Watch Live Demo on Youtube</a></li>
 </ul>-->
 
-# Tech Paper
+<br>
 
-[Tech Paper](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Deliverable%203_Tech%20Paper_Team%205.pdf)
+<h1 align="center">Tech Paper</h1>
+
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Tech Paper</a></p>
+
+<br>
 
 # Links to Jira & slack
 
@@ -124,12 +134,16 @@ The frontend of QuickLearning is implemented using ReactJs & PHP. So that the us
 
 [Slack Channel](http://brewingtechnology.slack.com)
 
-# User Stories & Test Case 
+<br>
 
-[User stories](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/userstory%20(2).xlsx)
+<h1 align="center">Test Cases & User Stories</h1>
 
-[Test cases](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Test_updated.xlsx)
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Test Cases</a></p>
 
-# Team Working Agreement
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/User%20Stories.xlsx">User Stories</a></p>
 
-[Team Working Agreement](https://github.com/BrewingTechnologies/BrewingTechnologies/blob/main/Team%20Working%20Agreement.pdf)
+<br>
+
+<h1 align="center">Team Working Agreement</h1>
+
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf">Team Working Agreement</a></p>
