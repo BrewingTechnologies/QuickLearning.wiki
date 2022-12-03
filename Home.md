@@ -81,9 +81,11 @@
 
 <br>
 
-# Custom Logo 
+<h1 align="center">QuickLearning Custom Logo</h1>
 
-[Logo](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/logo-dark.jpeg)
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo.jpeg">QuickLearning Logo</a></p>
+
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo_transparent.png">QuickLearning Logo: Transparent</a></p>
 
 <br>
 
