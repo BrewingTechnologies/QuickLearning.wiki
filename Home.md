@@ -11,7 +11,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <table>
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpeg" width="300"><br>Amit Bhayal<br /> (<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpeg" width="225"><br>Amit Bhayal<br /> (<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" width="225"><br>Ankush Gurhani<br /> (<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
     <td align="center" valign="center">
@@ -33,15 +33,15 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
   <tbody><tr>
     <caption><h2 style="font-size:40px;">Coding Languages</h2></caption>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/reactjs.jpg" height="200" width="200"><br>React Js<br /> </td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/reactjs.jpg" width="220"><br>React Js<br /> </td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/php.jpg" height="200" width="200"><br>PHP<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/php.jpg" width="220"><br>PHP<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/javascript.jpg" height="200" width="200"><br>JavaScript<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/javascript.jpg" width="220"><br>JavaScript<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/html.jpg" height="200" width="200"><br>HTML5<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/html.jpg" width="220"><br>HTML5<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/css.jpg" height="200" width="200"><br>CSS<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/css.jpg" width="220"><br>CSS<br /></td>
 </tr>
 </tbody></table>
 
@@ -61,15 +61,15 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 <tr>
 <caption><h2 style="font-size:40px;">Tools</h2></caption>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/xampp.jpg" height="200" width="200"><br>Xampp<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/xampp.jpg" width="220"><br>Xampp<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/visual%20studio%20code.jpg" height="200" width="200"><br>Visual Studio Code<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/visual%20studio%20code.jpg" width="220"><br>Visual Studio Code<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" height="200" width="200"><br>JIRA<br /> </td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" width="220"><br>JIRA<br /> </td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/slack.jpg" height="200" width="200"><br>slack <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/slack.jpg" width="220"><br>slack <br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg" height="200" width="200"><br>GitHub <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg" width="220"><br>GitHub <br /></td>
 </tbody></table>
 </tr>
 <td align="center" valign="center">
