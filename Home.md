@@ -52,11 +52,11 @@
 <tbody><tr>
 <caption><h2 style="font-size:40px;">Databases</h2></caption>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mongodb.jpg" height="200" width="200"><br>MongoDB<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mongodb.jpg" width="200"><br>MongoDB<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mysql.jpg" height="200" width="200"><br>MySQL<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mysql.jpg" width="200"><br>MySQL<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/apache.jpg" height="200" width="200"><br>Apache <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/apache.jpg" width="200"><br>Apache <br /></td>
 </tr>
 </tbody></table>
 
