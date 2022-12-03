@@ -26,7 +26,6 @@
 <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Usha%20Tirumalasetty.jpeg" width="225"><br>Usha Tirumalasetty <br />(<a href="mailto:ut47091n@pace.edu">ut47091n@pace.edu</a>)</td>
   </tr>
-<tr>
 </tbody></table>
 
 <br>
