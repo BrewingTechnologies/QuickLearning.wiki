@@ -72,6 +72,29 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
 
 # Presentations (Sprint Reviews)
 
+<p><strong>Sprint 1/Deliverable 1</strong></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Watch Presentation on Youtube</a></li>
+<li><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx">Download Presentation in .pptx Fromat</a></li>
+<li><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pdf" rel="nofollow">Download Presentation in .pdf Fromat</a></li>
+</ul>
+
+<p><strong>Sprint 2/Deliverable 2</strong></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a></li>
+<li><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx">Download Presentation in .pptx Fromat</a></li>
+<li><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf" rel="nofollow">Download Presentation in .pdf Fromat</a></li>
+<li><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/LIVE%20DEMO.mp4">Download Live Demo</a></li>
+</ul>
+
+<p><strong>Sprint 3/Deliverable 3</strong></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=38wKlUfpBC8&t=1s" rel="nofollow">Watch Presentation on Youtube</a></li>
+<li><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pptx">Download Presentation in .pptx Fromat</a></li>
+<li><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pdf" rel="nofollow">Download Presentation in .pdf Fromat</a></li>
+<li><a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg&t=1s">Watch Live Demo on Youtube</a></li>
+</ul>
+
 # Tech Paper
 
 [Tech Paper](https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Deliverable%203_Tech%20Paper_Team%205.pdf)
