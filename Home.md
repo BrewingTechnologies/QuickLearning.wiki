@@ -91,40 +91,38 @@
 
 <h1 align="center">Presentations (Sprint Reviews)</h1>
 
-<p align="center"><strong>Sprint 1/Deliverable 1</strong></p>
-<div align="center">
+<p align="center"><strong>Sprint 1/Deliverable 1</strong><br>
 <a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pptx">Download Presentation in .pptx Format</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/BrewingTechnologies%20-%20Deliverable%201.pdf" rel="nofollow">Download Presentation in .pdf Format</a>
-</div>
+</p>
 
 <br>
 
-<p align="center"><strong>Sprint 2/Deliverable 2</strong></p>
-<div align="center">
+<p align="center"><strong>Sprint 2/Deliverable 2</strong><br>
 <a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx">Download Presentation in .pptx Format</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
 <a href="https://www.youtube.com/watch?v=DTecCEeGKV4&feature=youtu.be">Watch Live Demo on Youtube</a>
-</div>
+</p>
 
 <br>
 
-<p align="center"><strong>Sprint 3/Deliverable 3</strong></p>
-<div align="center">
+<p align="center"><strong>Sprint 3/Deliverable 3</strong><br>
 <a href="https://www.youtube.com/watch?v=38wKlUfpBC8&t=1s" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pptx">Download Presentation in .pptx Format</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/CapstoneV1.0.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
 <a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg&t=1s">Watch Live Demo on Youtube</a>
-</div>
+</p>
 
-<!--<p><strong>Sprint 4/Deliverable 4</strong></p>
-<ul>
-<li><a href="" rel="nofollow">Watch Presentation on Youtube</a></li>
-<li><a href="">Download Presentation in .pptx Fromat</a></li>
-<li><a href="" rel="nofollow">Download Presentation in .pdf Fromat</a></li>
-<li><a href="">Watch Live Demo on Youtube</a></li>
-</ul>-->
+<br>
+
+<!--<p><strong>Sprint 4/Deliverable 4</strong><br>
+<a href="" rel="nofollow">Watch Presentation on Youtube</a>
+<a href="">Download Presentation in .pptx Fromat</a>
+<a href="" rel="nofollow">Download Presentation in .pdf Fromat</a>
+<a href="">Watch Live Demo on Youtube</a>
+</p>-->
 
 <br>
 
