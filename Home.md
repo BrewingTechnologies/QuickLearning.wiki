@@ -34,7 +34,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/React%20JS.png" width="300"><br>React Js<br /> </td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-09-28%20at%2010.05.47%20PM.png" width="225"><br>Jira<br /> </td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" width="225"><br>Jira<br /> </td>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/html.jpg" width="225"><br>HTML<br /></td>
   </tr>
@@ -59,7 +59,7 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-10-26%20at%202.56.10%20PM.png" width="225"><br>Visual Code <br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/xampp.jpeg" width="225"><br>Xampp <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/xampp.jpg" width="225"><br>Xampp <br /></td>
 <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg" width="225"><br>Github <br /></td>
 </tr>
