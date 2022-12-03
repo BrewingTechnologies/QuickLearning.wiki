@@ -36,32 +36,32 @@ And the **_Database_** we are using testing **_Mongo DB_** and MySQL.
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-09-28%20at%2010.05.47%20PM.png" width="225"><br>Jira<br /> </td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-09-28%20at%2012.51.20%20PM.png" width="225"><br>HTML & CSS<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/html.jpg" width="225"><br>HTML<br /></td>
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/java.png" width="225"><br>Java<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/javascript.jpg" width="225"><br>Javascript<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/mongodb.png" width="225"><br>Mongo DB <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mongodb.jpg" width="225"><br>Mongo DB<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/WhatsApp%20Image%202022-10-26%20at%202.11.13%20PM.jpeg" width="225"><br>Slack <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/slack.jpg" width="225"><br>Slack <br /></td>
 </tr>
 <tr>
     <td align="center" valign="center">
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Mysql.jpeg" width="225"><br>Mysql<br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mysql.jpg" width="225"><br>Mysql<br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Php.jpeg" width="225"><br>Php <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/php.jpg" width="225"><br>Php <br /></td>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-10-26%20at%202.54.27%20PM.png" width="225"><br>Apache <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/apache.jpg" width="225"><br>Apache <br /></td>
 </tr>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-10-26%20at%202.56.10%20PM.png" width="225"><br>Visual Code <br /></td>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/xampp.jpeg" width="225"><br>Xampp <br /></td>
 <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/Screen%20Shot%202022-10-26%20at%202.58.33%20PM.png" width="225"><br>Github <br /></td>
+<img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg" width="225"><br>Github <br /></td>
 </tr>
 </tr>
 </tbody></table>
