@@ -1,10 +1,8 @@
-# <img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Team%20Members/logo-dark.jpeg" width="150" height="50">
+<h1 align="center"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo.jpeg" width="175" height="65"></h1>
 This is a web based learning management application designed specifically to create, distribute, and manage the delivery of educational content. Making the course details available to the student all in one place. The primary goal of QuickLearning is helping the student plan their course work and prioritize the deadlines in a better way. Using QuickLearning the admin can create different user profiles like Teacher and Student. This allows the teacher to review the individual performance of each student. Due to push notifications the students never miss any new content uploaded also the deadlines allow them to submit the assignment on time. QuickLearning can be a stand alone product hosted on the company server, or it can be hosted on a cloud based platform by a software firm.
 
 <h1 align="left">Design</h1>
-The frontend of QuickLearning is implemented using ReactJs & PHP. So that the user can view their courses/portal using the website as well as the mobile application.<br />
-For backend we are using java, and for testing Node JS.<br />
-And the Database we are using testing Mongo DB, MySQL and apache.
+The frontend of QuickLearning is implemented using ReactJs & PHP. So that the user can view their courses/portal using the website as well as the mobile application. For backend we are using java, and for testing Node JS and the Database we are using testing Mongo DB, MySQL and apache.
 
 <h1 align="left">Team Members</h1>
 <table>
@@ -26,6 +24,8 @@ And the Database we are using testing Mongo DB, MySQL and apache.
   </tr>
 <tr>
 </tbody></table>
+
+<br>
 
 # Languages, Databases and Tools
 <table  align=center>
