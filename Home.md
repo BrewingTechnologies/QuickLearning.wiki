@@ -105,7 +105,7 @@
 <a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pptx">Download Presentation in .pptx Fromat</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/Capstone%20Project%202.pdf" rel="nofollow">Download Presentation in .pdf Fromat</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Presentation/LIVE%20DEMO.mp4">Download Live Demo</a>
+<a href="https://www.youtube.com/watch?v=DTecCEeGKV4&feature=youtu.be">Watch Live Demo on Youtube</a>
 </div>
 
 <br>
