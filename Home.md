@@ -33,7 +33,7 @@
 <h1 align="center">Languages, Databases and Tools</h1>
 <table  align=center>
   <tbody><tr>
-    <caption><h2 style="font-size:40px;">Coding Languages</h2></caption>
+    <caption><h2>Coding Languages</h2></caption>
     <td align="center" valign="center">
 <a href="https://reactjs.org/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/reactjs.jpg" height="100"  width="100"></a><br>React Js<br /></td>
     <td align="center" valign="center">
@@ -49,7 +49,7 @@
 
 <table  align=center>
 <tbody><tr>
-<caption><h2 style="font-size:40px;">Databases</h2></caption>
+<caption><h2>Databases</h2></caption>
     <td align="center" valign="center">
 <a href="https://www.mongodb.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mongodb.jpg" height="100"  width="100"></a><br>MongoDB<br /></td>
     <td align="center" valign="center">
@@ -61,7 +61,7 @@
 
 <table  align=center>
 <tr>
-<caption><h2 style="font-size:40px;">Tools</h2></caption>
+<caption><h2>Tools</h2></caption>
     <td align="center" valign="center">
 <a href="https://www.apachefriends.org/index.html"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/xampp.jpg" height="100" width="100"></a><br>Xampp<br /></td>
     <td align="center" valign="center">
@@ -86,13 +86,12 @@
 
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo_transparent%20background.png">QuickLearning Logo: Transparent Background</a></p>
 
-<h1 align="center">Presentations (Sprint Reviews)</h1>
+<h1 align="center">Presentations (Sprint Reviews)</h1><br>
 
 <p align="center"><strong>Sprint 1/Deliverable 1</strong><br>
 <a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pptx">Download Presentation in .pptx Format</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pdf" rel="nofollow">Download Presentation in .pdf Format</a>
-</p>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
 
 <br>
 
@@ -100,8 +99,7 @@
 <a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pptx">Download Presentation in .pptx Format</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
-<a href="https://www.youtube.com/watch?v=DTecCEeGKV4">Watch Demo 1 on Youtube</a>
-</p>
+<a href="https://www.youtube.com/watch?v=DTecCEeGKV4">Watch Demo 1 on Youtube</a><br>
 
 <br>
 
@@ -109,8 +107,7 @@
 <a href="https://www.youtube.com/watch?v=38wKlUfpBC8" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pptx">Download Presentation in .pptx Format</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pdf" rel="nofollow">Download Presentation in .pdf Format</a><br>
-<a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Watch Demo 2 on Youtube</a>
-</p>
+<a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Watch Demo 2 on Youtube</a><br>
 
 <br>
 
@@ -118,10 +115,8 @@
 <a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="">Download Presentation in .pptx Fromat</a><br>
 <a href="" rel="nofollow">Download Presentation in .pdf Fromat</a><br>
-<a href="">Watch Demo 3 on Youtube</a>
+<a href="">Watch Demo 3 on Youtube</a><br>
 </p>
-
-<br>
 
 <h1 align="center">Tech Paper</h1>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Tech Paper</a></p>
