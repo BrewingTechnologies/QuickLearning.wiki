@@ -86,8 +86,6 @@
 
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo_transparent%20background.png">QuickLearning Logo: Transparent Background</a></p>
 
-<br>
-
 <h1 align="center">Presentations (Sprint Reviews)</h1>
 
 <p align="center"><strong>Sprint 1/Deliverable 1</strong><br>
@@ -136,15 +134,11 @@
 <a href="http://brewingtechnology.slack.com">Slack</a>
 </p>
 
-<br>
-
 <h1 align="center">Test Cases & User Stories</h1>
 <p align="center">
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Test Cases</a><br><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/User%20Stories.xlsx">User Stories</a>
 </p>
-
-<br>
 
 <h1 align="center">Team Working Agreement</h1>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf">Team Working Agreement</a></p>
