@@ -119,8 +119,8 @@
 </p>
 
 <h1 align="center">Project Related Documents & Links</h1>
-<h3 align="center">Download/View Tech Paper in PDF/.pdf Fromat</h3>
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Tech Paper</a>
+<h3 align="center">Tech Paper</h3>
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Download/View Tech Paper in PDF/.pdf Fromat</a>
 
 <h3 align="center">Links to Jira & slack</h3>
 <p align="center"><a href="https://quicklearningbybrewingtechs.atlassian.net">BrewingTechnologies on Jira</a><br><br>
