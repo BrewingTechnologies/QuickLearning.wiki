@@ -35,15 +35,15 @@
   <tbody><tr>
     <caption><h2 style="font-size:40px;">Coding Languages</h2></caption>
     <td align="center" valign="center">
-<a href="https://reactjs.org/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/reactjs.jpg"  width="220"></a><br>React Js<br /></td>
+<a href="https://reactjs.org/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/reactjs.jpg" height="100"  width="100"></a><br>React Js<br /></td>
     <td align="center" valign="center">
-<a href="https://www.php.net/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/php.jpg"  width="220"></a><br>PHP<br /></td>
+<a href="https://www.php.net/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/php.jpg" height="100"  width="100"></a><br>PHP<br /></td>
     <td align="center" valign="center">
-<a href="https://www.javascript.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/javascript.jpg"  width="220"></a><br>JavaScript<br /></td>
+<a href="https://www.javascript.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/javascript.jpg" height="100"  width="100"></a><br>JavaScript<br /></td>
     <td align="center" valign="center">
-<a href="https://html.com/html5/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/html.jpg"  width="220"></a><br>HTML5<br /></td>
+<a href="https://html.com/html5/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/html.jpg" height="100"  width="100"></a><br>HTML5<br /></td>
     <td align="center" valign="center">
-<a href="https://en.wikipedia.org/wiki/CSS"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/css.jpg"  width="220"></a><br>CSS<br /></td>
+<a href="https://en.wikipedia.org/wiki/CSS"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/css.jpg" height="100"  width="100"></a><br>CSS<br /></td>
 </tr>
 </tbody></table>
 
@@ -51,11 +51,11 @@
 <tbody><tr>
 <caption><h2 style="font-size:40px;">Databases</h2></caption>
     <td align="center" valign="center">
-<a href="https://www.mongodb.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mongodb.jpg"  width="220"></a><br>MongoDB<br /></td>
+<a href="https://www.mongodb.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mongodb.jpg" height="100"  width="100"></a><br>MongoDB<br /></td>
     <td align="center" valign="center">
-<a href="https://www.mysql.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mysql.jpg"  width="220"></a><br>MySQL<br /></td>
+<a href="https://www.mysql.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/mysql.jpg" height="100"  width="100"></a><br>MySQL<br /></td>
     <td align="center" valign="center">
-<a href="https://www.apache.org/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/apache.jpg"  width="220"></a><br>Apache <br /></td>
+<a href="https://www.apache.org/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/apache.jpg" height="100"  width="100"></a><br>Apache <br /></td>
 </tr>
 </tbody></table>
 
@@ -63,15 +63,15 @@
 <tr>
 <caption><h2 style="font-size:40px;">Tools</h2></caption>
     <td align="center" valign="center">
-<a href="https://www.apachefriends.org/index.html"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/xampp.jpg"  width="220"></a><br>Xampp<br /></td>
+<a href="https://www.apachefriends.org/index.html"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/xampp.jpg" height="100" width="100"></a><br>Xampp<br /></td>
     <td align="center" valign="center">
-<a href="https://code.visualstudio.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/visual%20studio%20code.jpg"  width="220"></a><br>Visual Studio Code<br /></td>
+<a href="https://code.visualstudio.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/visual%20studio%20code.jpg" height="100" width="100"></a><br>Visual Studio Code<br /></td>
     <td align="center" valign="center">
-<a href="https://jira.atlassian.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg"  width="220"></a><br>JIRA<br /> </td>
+<a href="https://jira.atlassian.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" height="100" width="100"></a><br>JIRA<br /> </td>
     <td align="center" valign="center">
-<a href="https://slack.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/slack.jpg"  width="220"></a><br>slack <br /></td>
+<a href="https://slack.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/slack.jpg" height="100" width="100"></a><br>slack <br /></td>
     <td align="center" valign="center">
-<a href="https://github.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg"  width="220"></a><br>GitHub <br /></td>
+<a href="https://github.com/"><img src="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg" height="100" width="100"></a><br>GitHub <br /></td>
 </tbody></table>
 </tr>
 <td align="center" valign="center">
