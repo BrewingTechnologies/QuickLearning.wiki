@@ -126,8 +126,6 @@
 <h1 align="center">Tech Paper</h1>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Tech Paper</a></p>
 
-<br>
-
 <h1 align="center">Links to Jira & slack</h1>
 <p align="center">
 <a href="https://quicklearningbybrewingtechs.atlassian.net">Jira</a><br><br>
