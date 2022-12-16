@@ -119,17 +119,17 @@
 </p>
 
 <h1 align="center">Project Related Documents & Links</h1>
-<h3 align="center">Tech Paper</h3>
+<h3 align="center">Download/View Tech Paper in PDF/.pdf Fromat</h3>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Tech Paper</a>
 
 <h3 align="center">Links to Jira & slack</h3>
-<p align="center"><a href="https://quicklearningbybrewingtechs.atlassian.net">Jira</a><br><br>
-<a href="http://brewingtechnology.slack.com">Slack</a>
+<p align="center"><a href="https://quicklearningbybrewingtechs.atlassian.net">BrewingTechnologies on Jira</a><br><br>
+<a href="http://brewingtechnology.slack.com">BrewingTechnologies on Slack</a>
 
 <h3 align="center">Test Cases & User Stories</h3>
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Test Cases</a><br><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/User%20Stories.xlsx">User Stories</a>
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Download Test Cases in Excel Sheet/.xlsx Fromat</a><br><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/User%20Stories.xlsx">Download User Stories in Excel Sheet/.xlsx Fromat</a>
 
 <h3 align="center">Team Working Agreement</h3>
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf">Team Working Agreement</a>
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf">Download/View Team Working Agreement in PDF/.pdf Fromat</a>
 </p>
