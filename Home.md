@@ -97,7 +97,7 @@
 
 <p align="center"><strong>Sprint 2/Deliverable 2</strong><br>
 <a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pptx">DDownload Presentation in PowerPoint/.pptx Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
 <a href="https://www.youtube.com/watch?v=DTecCEeGKV4">Watch Demo 1 on Youtube</a><br>
 
