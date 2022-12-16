@@ -137,3 +137,4 @@
 <h3 align="center">Team Working Agreement</h3>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf">View/Download Team Working Agreement in PDF/.pdf Fromat</a>
 </p>
+<hr>
