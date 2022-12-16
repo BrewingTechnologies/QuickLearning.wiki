@@ -118,20 +118,18 @@
 <a href="">Watch Demo 3 on Youtube</a><br>
 </p>
 
-<h1 align="center">Tech Paper</h1>
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Tech Paper</a></p>
+<h1 align="center">Project Related Documents & Links</h1>
+<h3 align="center">Tech Paper</h3>
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">Tech Paper</a>
 
-<h1 align="center">Links to Jira & slack</h1>
-<p align="center">
-<a href="https://quicklearningbybrewingtechs.atlassian.net">Jira</a><br><br>
+<h3 align="center">Links to Jira & slack</h3>
+<p align="center"><a href="https://quicklearningbybrewingtechs.atlassian.net">Jira</a><br><br>
 <a href="http://brewingtechnology.slack.com">Slack</a>
-</p>
 
-<h1 align="center">Test Cases & User Stories</h1>
-<p align="center">
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Test Cases</a><br><br>
+<h3 align="center">Test Cases & User Stories</h3>
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Test Cases</a><br><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/User%20Stories.xlsx">User Stories</a>
-</p>
 
-<h1 align="center">Team Working Agreement</h1>
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf">Team Working Agreement</a></p>
+<h3 align="center">Team Working Agreement</h3>
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf">Team Working Agreement</a>
+</p>
