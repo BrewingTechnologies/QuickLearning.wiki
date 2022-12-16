@@ -8,6 +8,14 @@
 
 <br>
 
+<h1 align="center">QuickLearning Custom Logo</h1>
+
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo.jpeg">QuickLearning Logo</a></p>
+
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo_transparent%20background.png">QuickLearning Logo: Transparent Background</a></p>
+
+<br>
+
 <h1 align="center">Team Members</h1>
 <table align="center">
   <tbody><tr>
@@ -79,12 +87,6 @@
 </tbody></table>
 
 <br>
-
-<h1 align="center">QuickLearning Custom Logo</h1>
-
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo.jpeg">QuickLearning Logo</a></p>
-
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/QuickLearning%20Logo/logo_transparent%20background.png">QuickLearning Logo: Transparent Background</a></p>
 
 <h1 align="center">Presentations (Sprint Reviews)</h1><br>
 
