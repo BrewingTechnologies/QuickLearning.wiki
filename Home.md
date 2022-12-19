@@ -123,7 +123,7 @@
 
 <hr>
 
-<h1 align="center">Project Related Documents & Links</h1>
+<h1 align="center">Project Related Artifacts</h1>
 
 <h3 align="center">Product Personas</h3>
 <p align="center"><a href="" rel="nofollow">Persona 1</a><br>
@@ -136,6 +136,10 @@
 <a href="" rel="nofollow">Sprint 2/Deliverable 2 Burndown and Completed Tasks</a><br>
 <a href="" rel="nofollow">Sprint 3/Deliverable 3 Burndown and Completed Tasks</a><br>
 <a href="" rel="nofollow">Sprint 4/Deliverable 4 Burndown and Completed Tasks</a><br>
+
+<hr>
+
+<h1 align="center">Project Related Documents & Links</h1>
 
 <h3 align="center">QuickLearning Technical Paper</h3>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">View/Download Tech Paper in PDF/.pdf Fromat</a>
