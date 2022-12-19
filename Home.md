@@ -89,33 +89,33 @@
 
 <hr>
 
-<h1 align="center">Presentations (Sprint Reviews)</h1><br>
+<h1 align="center">Presentations (Sprint Reviews)</h1>
 
-<p align="center"><strong>Sprint 1/Deliverable 1</strong><br>
-<a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Watch Presentation on Youtube</a><br>
+<h3 align="center">Sprint 1/Deliverable 1</h3>
+<p align="center"><a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a>
 
 <br>
 
-<p align="center"><strong>Sprint 2/Deliverable 2</strong><br>
-<a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a><br>
+<h3 align="center">Sprint 2/Deliverable 2</h3>
+<p align="center"><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="https://www.youtube.com/watch?v=DTecCEeGKV4">Watch Demo 1 on Youtube</a><br>
+<a href="https://www.youtube.com/watch?v=DTecCEeGKV4">Watch Demo 1 on Youtube</a>
 
 <br>
 
-<p align="center"><strong>Sprint 3/Deliverable 3</strong><br>
-<a href="https://www.youtube.com/watch?v=38wKlUfpBC8" rel="nofollow">Watch Presentation on Youtube</a><br>
+<h3 align="center">Sprint 3/Deliverable 3</h3>
+<p align="center"><a href="https://www.youtube.com/watch?v=38wKlUfpBC8" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Watch Demo 2 on Youtube</a><br>
+<a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Watch Demo 2 on Youtube</a>
 
 <br>
 
-<p align="center"><strong>Sprint 4/Deliverable 4</strong><br>
-<a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
+<h3 align="center">Sprint 4/Deliverable 4</h3>
+<p align="center"><a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
 <a href="" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
 <a href="">Watch Demo 3 on Youtube</a><br>
