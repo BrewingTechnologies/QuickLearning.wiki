@@ -125,8 +125,14 @@
 
 <h1 align="center">Project Related Documents & Links</h1>
 
-<p align="center"><strong>Sprint Burndown Charts and Completed Tasks</strong><br>
-<a href="" rel="nofollow">Sprint 1/Deliverable 1 Burndown and Completed Tasks</a><br>
+<h3 align="center">Product Personas</h3>
+<p align="center"><a href="" rel="nofollow">Persona 1</a><br>
+<a href="" rel="nofollow">Persona 2</a><br>
+<a href="" rel="nofollow">Persona 3</a><br>
+<a href="" rel="nofollow">Persona 4</a><br>
+
+<h3 align="center">Sprint Burndown Charts and Completed Tasks</h3>
+<p align="center"><a href="" rel="nofollow">Sprint 1/Deliverable 1 Burndown and Completed Tasks</a><br>
 <a href="" rel="nofollow">Sprint 2/Deliverable 2 Burndown and Completed Tasks</a><br>
 <a href="" rel="nofollow">Sprint 3/Deliverable 3 Burndown and Completed Tasks</a><br>
 <a href="" rel="nofollow">Sprint 4/Deliverable 4 Burndown and Completed Tasks</a><br>
@@ -141,7 +147,7 @@
 <h3 align="center">Acceptance Test Cases</h3>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Download Test Cases in Excel Sheet/.xlsx Fromat</a><br>
 
-<p align="center"><h3 align="center">User Stories</h3>
+<h3 align="center">User Stories</h3>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/User%20Stories.xlsx">Download User Stories in Excel Sheet/.xlsx Fromat</a><br>
 
 <h3 align="center">Team Working Agreement</h3>
