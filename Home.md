@@ -124,6 +124,13 @@
 <hr>
 
 <h1 align="center">Project Related Documents & Links</h1>
+
+<p align="center"><strong>Sprint Burndown Charts and Completed Tasks</strong><br>
+<a href="" rel="nofollow">Sprint 1/Deliverable 1 Burndown and Completed Tasks</a><br>
+<a href="" rel="nofollow">Sprint 2/Deliverable 2 Burndown and Completed Tasks</a><br>
+<a href="" rel="nofollow">Sprint 3/Deliverable 3 Burndown and Completed Tasks</a><br>
+<a href="" rel="nofollow">Sprint 4/Deliverable 4 Burndown and Completed Tasks</a><br>
+
 <h3 align="center">QuickLearning Technical Paper</h3>
 <p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Tech%20Paper/Tech%20Paper.pdf">View/Download Tech Paper in PDF/.pdf Fromat</a>
 
