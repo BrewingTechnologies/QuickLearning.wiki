@@ -126,16 +126,18 @@
 <h1 align="center">Project Related Artifacts</h1>
 
 <h3 align="center">Product Personas</h3>
-<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%201.jpg" rel="nofollow">Persona 1: Admin/Principal</a><br>
+<p align="center">
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%201.jpg" rel="nofollow">Persona 1: Admin/Principal</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%202.jpg" rel="nofollow">Persona 2: Teacher</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%203.jpg" rel="nofollow">Persona 3: Student</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%204.jpg" rel="nofollow">Persona 4: Student</a><br>
 
 <h3 align="center">Sprint Burndown Charts and Completed Tasks</h3>
-<p align="center"><a href="" rel="nofollow">Sprint 1/Deliverable 1 Burndown and Completed Tasks</a><br>
-<a href="" rel="nofollow">Sprint 2/Deliverable 2 Burndown and Completed Tasks</a><br>
-<a href="" rel="nofollow">Sprint 3/Deliverable 3 Burndown and Completed Tasks</a><br>
-<a href="" rel="nofollow">Sprint 4/Deliverable 4 Burndown and Completed Tasks</a><br>
+<p align="center">
+<a href="" rel="nofollow">Sprint 1/Deliverable 1 Burndown Chart</a><br>
+<a href="" rel="nofollow">Sprint 2/Deliverable 2 Burndown Chart</a><br>
+<a href="" rel="nofollow">Sprint 3/Deliverable 3 Burndown Chart</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Burndown%20Charts/Sprint%204%20Burndown%20Chart.jpg" rel="nofollow">Sprint 4/Deliverable 4 Burndown Chart</a><br>
 
 <hr>
 
