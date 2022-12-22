@@ -126,10 +126,10 @@
 <h1 align="center">Project Related Artifacts</h1>
 
 <h3 align="center">Product Personas</h3>
-<p align="center"><a href="" rel="nofollow">Persona 1</a><br>
-<a href="" rel="nofollow">Persona 2</a><br>
-<a href="" rel="nofollow">Persona 3</a><br>
-<a href="" rel="nofollow">Persona 4</a><br>
+<p align="center"><a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%201.jpg" rel="nofollow">Persona 1: Admin/Principal</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%202.jpg" rel="nofollow">Persona 2: Teacher</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%203.jpg" rel="nofollow">Persona 3: Student</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%204.jpg" rel="nofollow">Persona 4: Student</a><br>
 
 <h3 align="center">Sprint Burndown Charts and Completed Tasks</h3>
 <p align="center"><a href="" rel="nofollow">Sprint 1/Deliverable 1 Burndown and Completed Tasks</a><br>
