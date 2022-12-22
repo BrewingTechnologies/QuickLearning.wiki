@@ -132,7 +132,7 @@
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%203.jpg" rel="nofollow">Persona 3: Student</a><br>
 <a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Personas/Persona%204.jpg" rel="nofollow">Persona 4: Student</a><br>
 
-<h3 align="center">Sprint Burndown Charts and Completed Tasks</h3>
+<h3 align="center">Sprint/Deliverable Burndown Charts</h3>
 <p align="center">
 <a href="" rel="nofollow">Sprint 1/Deliverable 1 Burndown Chart</a><br>
 <a href="" rel="nofollow">Sprint 2/Deliverable 2 Burndown Chart</a><br>
