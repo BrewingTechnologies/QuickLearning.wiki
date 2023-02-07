@@ -93,8 +93,8 @@
 
 <h3 align="center">Sprint 5/Deliverable 5</h3>
 <p align="center"><a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%205_Deliverable%205.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
+<a href="https://github.com/BrewingTechnologies/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%205_Deliverable%205.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
 <a href="">Watch Demo 4 on Youtube</a>
 
 <br>
